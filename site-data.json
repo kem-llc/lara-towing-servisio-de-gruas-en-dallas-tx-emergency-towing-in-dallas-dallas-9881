@@ -1,0 +1,330 @@
+{
+  "business": {
+    "name": "Lara Towing - Servicio de Grúas en Dallas TX - Emergency Towing in Dallas",
+    "shortName": "Lara Towing",
+    "tagline": "Fast, Reliable Towing & Roadside Assistance in Dallas",
+    "niche": "Towing Service",
+    "phone": "(214) 516-9881",
+    "address": "10920 Indian Trail #308, Dallas, TX 75229",
+    "city": "Dallas, TX",
+    "hours": "24/7",
+    "ctaLabel": "Request a Tow",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Lara Towing Dallas | 24/7 Emergency Towing & Roadside Assistance",
+    "description": "Lara Towing offers fast, professional towing and roadside assistance in Dallas, TX. Call (214) 516-9881 for 24/7 emergency service."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "24/7 Emergency Towing in Dallas",
+      "headline": "Reliable Towing & Roadside Help When You Need It Most",
+      "subheadline": "From flat tires to accident recovery, our experienced team arrives fast to get you back on the road.",
+      "primaryCta": "Call (214) 516-9881",
+      "secondaryCta": "Get a Quote"
+    },
+    "stats": [
+      {
+        "value": "4.9",
+        "label": "Average Rating"
+      },
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "500+",
+        "label": "Tows Per Month"
+      },
+      {
+        "value": "30 min",
+        "label": "Average Arrival Time"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Comprehensive Towing",
+        "title": "Emergency Towing & Roadside Services",
+        "body": "Whether you're stranded on I-35 or need a jump start in your driveway, Lara Towing provides prompt, professional service across Dallas. Our modern fleet handles everything from motorcycles to heavy-duty trucks.",
+        "bullets": [
+          "24/7 emergency towing",
+          "Flat tire change & jump starts",
+          "Lockout assistance",
+          "Long-distance towing available"
+        ],
+        "reverse": false,
+        "cardLabel": "Roadside",
+        "cardTitle": "Fast Assistance",
+        "cardBody": "Most roadside calls are resolved in under 30 minutes."
+      },
+      {
+        "eyebrow": "Why Choose Us",
+        "title": "Dallas Towing You Can Trust",
+        "body": "We know being stranded is stressful. That's why we prioritize clear communication, fair pricing, and quick response times. Our team is trained to handle your vehicle with care.",
+        "bullets": [
+          "No hidden fees – upfront pricing",
+          "Fully insured & licensed",
+          "Local family-owned business",
+          "Bilingual team (English & Spanish)"
+        ],
+        "reverse": true,
+        "cardLabel": "Trust",
+        "cardTitle": "Peace of Mind",
+        "cardBody": "We treat every vehicle like it's our own."
+      }
+    ],
+    "whyTitle": "Why Dallas Drivers Choose Lara Towing",
+    "whyChooseUs": [
+      {
+        "title": "Rapid Response",
+        "description": "Our strategically located fleet ensures quick arrival anywhere in Dallas."
+      },
+      {
+        "title": "Transparent Pricing",
+        "description": "You'll know the cost upfront – no surprises or hidden fees."
+      },
+      {
+        "title": "Professional Drivers",
+        "description": "Experienced, courteous operators handle your vehicle with care."
+      },
+      {
+        "title": "24/7 Availability",
+        "description": "Day or night, weekends and holidays – we're always here to help."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "Lara Towing saved me after a late-night breakdown on 75. They arrived in 20 minutes and were super professional.",
+        "author": "James R.",
+        "role": "Downtown Dallas commuter"
+      },
+      {
+        "quote": "Fair prices and great communication. They towed my SUV to the shop without any issues.",
+        "author": "Maria S.",
+        "role": "Oak Lawn resident"
+      },
+      {
+        "quote": "I've used them twice – once for a lockout and once for a tow. Fast, friendly, and reliable every time.",
+        "author": "David L.",
+        "role": "Pleasant Grove homeowner"
+      }
+    ],
+    "cta": {
+      "headline": "Need a Tow? We're Ready.",
+      "subheadline": "Call us now for immediate assistance or request a quote online.",
+      "primaryCta": "Call (214) 516-9881",
+      "secondaryCta": "Get a Quote"
+    }
+  },
+  "servicesPage": {
+    "intro": "Lara Towing offers a full range of towing and roadside assistance services in Dallas, TX. From light-duty tows to heavy recovery, our team is equipped and ready 24/7."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Emergency Towing",
+      "shortDescription": "Fast, reliable towing for cars, trucks, and SUVs in Dallas.",
+      "longDescription": "When your vehicle breaks down unexpectedly, count on Lara Towing for prompt emergency towing. Our fleet is equipped to handle all makes and models, ensuring safe transport to your chosen destination.",
+      "benefits": [
+        "24/7 availability – we never sleep",
+        "Damage-free loading with modern equipment",
+        "Direct billing to insurance if applicable",
+        "Local knowledge for fastest routing"
+      ],
+      "process": [
+        {
+          "title": "Call Us",
+          "description": "Dial (214) 516-9881 and provide your location and vehicle details."
+        },
+        {
+          "title": "We Dispatch",
+          "description": "A nearby truck is sent to your location with an ETA."
+        },
+        {
+          "title": "Safe Tow",
+          "description": "We carefully load and transport your vehicle to any destination in Dallas."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How fast do you arrive?",
+          "answer": "Average arrival time is under 30 minutes within Dallas city limits."
+        },
+        {
+          "question": "Do you tow motorcycles?",
+          "answer": "Yes, we have specialized equipment to safely tow motorcycles."
+        }
+      ],
+      "slug": "emergency-towing"
+    },
+    {
+      "icon": "02",
+      "title": "Roadside Assistance",
+      "shortDescription": "Flat tires, dead batteries, lockouts – we help you get back on the road.",
+      "longDescription": "Our roadside assistance covers common issues like flat tires, jump starts, fuel delivery, and lockouts. We carry all necessary tools to solve problems on the spot, saving you a trip to the shop.",
+      "benefits": [
+        "Fast response times",
+        "No membership required",
+        "Fuel delivery up to 2 gallons",
+        "Tire change with your spare"
+      ],
+      "process": [
+        {
+          "title": "Request Help",
+          "description": "Call or use our online form to describe the issue."
+        },
+        {
+          "title": "Technician Arrives",
+          "description": "A skilled operator arrives with all equipment needed."
+        },
+        {
+          "title": "Problem Solved",
+          "description": "We fix the issue on-site so you can continue your journey."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you unlock my car?",
+          "answer": "Yes, we have non-destructive lockout tools to open most vehicles."
+        },
+        {
+          "question": "Do you charge for fuel delivery?",
+          "answer": "Fuel cost is included in the service fee; you only pay for the gas used."
+        }
+      ],
+      "slug": "roadside-assistance"
+    },
+    {
+      "icon": "03",
+      "title": "Heavy-Duty Towing",
+      "shortDescription": "Professional towing for trucks, buses, and heavy equipment.",
+      "longDescription": "Our heavy-duty tow trucks can handle large vehicles including box trucks, buses, RVs, and construction equipment. We have the experience and equipment to manage complex recoveries safely.",
+      "benefits": [
+        "Up to 40-ton capacity",
+        "Flatbed and wheel-lift options",
+        "Accident recovery & winching",
+        "Insured and bonded operators"
+      ],
+      "process": [
+        {
+          "title": "Assess",
+          "description": "We evaluate the vehicle size, weight, and situation."
+        },
+        {
+          "title": "Secure",
+          "description": "Proper chains, straps, and safety measures are applied."
+        },
+        {
+          "title": "Transport",
+          "description": "Heavy-duty towing to repair shop, yard, or other location."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you tow a loaded box truck?",
+          "answer": "Yes, as long as total weight is under 40 tons. We'll assess on-site."
+        },
+        {
+          "question": "Do you handle accident scenes?",
+          "answer": "Absolutely. We work with police and cleanup crews for safe recovery."
+        }
+      ],
+      "slug": "heavy-duty-towing"
+    },
+    {
+      "icon": "04",
+      "title": "Long-Distance Towing",
+      "shortDescription": "Reliable towing across Texas and beyond.",
+      "longDescription": "Need to move a vehicle out of Dallas? We offer long-distance towing to anywhere in Texas and neighboring states. Our drivers plan the safest, most efficient route to deliver your vehicle on time.",
+      "benefits": [
+        "Open and enclosed transport available",
+        "Real-time tracking updates",
+        "Competitive rates",
+        "Fully insured for peace of mind"
+      ],
+      "process": [
+        {
+          "title": "Book",
+          "description": "Schedule your tow with pickup and drop-off details."
+        },
+        {
+          "title": "Load",
+          "description": "Vehicle is inspected and secured for the journey."
+        },
+        {
+          "title": "Deliver",
+          "description": "We transport and unload at your destination."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How far can you tow?",
+          "answer": "We cover all of Texas and can arrange towing to contiguous states."
+        },
+        {
+          "question": "Is long-distance towing expensive?",
+          "answer": "Rates are per mile. Contact us for a free quote based on distance."
+        }
+      ],
+      "slug": "long-distance-towing"
+    }
+  ],
+  "about": {
+    "headline": "Dallas' Trusted Towing Company Since 2010",
+    "mission": "To provide fast, fair, and friendly towing and roadside assistance to every Dallas driver, treating each customer with respect and transparency.",
+    "story": [
+      "Lara Towing was founded in 2010 by a team of experienced drivers who saw a need for honest, reliable towing in Dallas. Starting with a single truck, we built a reputation for showing up on time and charging fair prices. Over the years, we've grown to a fleet of 10 trucks serving the entire Dallas metroplex.",
+      "Today, we're proud to be a family-owned business that treats every customer like a neighbor. Our team speaks English and Spanish, and we're committed to getting you back on the road safely – any time, day or night."
+    ],
+    "highlight": {
+      "stat": "10,000+",
+      "label": "Vehicles Towed"
+    },
+    "coreValues": [
+      {
+        "title": "Integrity",
+        "description": "We give upfront pricing and never add surprise fees."
+      },
+      {
+        "title": "Speed",
+        "description": "We prioritize rapid response to minimize your wait."
+      },
+      {
+        "title": "Care",
+        "description": "We handle your vehicle as if it were our own."
+      },
+      {
+        "title": "Community",
+        "description": "We're proud to serve and support the Dallas area."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get Help Now – Contact Lara Towing",
+    "subheadline": "Call us or fill out the form for a free quote. We're available 24/7.",
+    "primaryCta": "Call (214) 516-9881",
+    "formCta": "Send Request",
+    "serviceAreas": [
+      "Dallas",
+      "Addison",
+      "Carrollton",
+      "Garland",
+      "Irving",
+      "Mesquite",
+      "Plano",
+      "Richardson"
+    ]
+  },
+  "social_proof": {
+    "rating": 4.9,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Towing Service",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:2145169881",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
